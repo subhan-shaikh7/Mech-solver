@@ -1,0 +1,356 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MECH SOLVER | Varignon's Theorem</title>
+
+    <link rel="stylesheet" href="css/varignons-theorem.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">MECH SOLVER</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="units.html">Units</a>
+            <a href="unit1.html">Unit 1</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-heading">
+            <p class="unit-label">UNIT 1 - FORCES & MOMENTS</p>
+
+            <h1>Varignon's Theorem Calculator</h1>
+
+            <p>
+                Calculate and verify the moment of a force
+                using Varignon's theorem.
+            </p>
+        </section>
+
+        <section class="calculator-container">
+
+            <div class="input-card">
+
+                <h2>Enter Numerical Values</h2>
+
+                <p class="instruction">
+                    Enter the force, its angle and the coordinates
+                    of its point of application relative to O.
+                </p>
+
+                <div class="form-group">
+                    <label for="force">Force Magnitude (F) in N</label>
+                    <input
+                        type="number"
+                        id="force"
+                        placeholder="Example: 100"
+                        min="0"
+                        step="any">
+                </div>
+
+                <div class="form-group">
+                    <label for="angle">Force Angle (θ) in degrees</label>
+                    <input
+                        type="number"
+                        id="angle"
+                        placeholder="Example: 30"
+                        step="any">
+                </div>
+
+                <div class="form-group">
+                    <label for="xPosition">
+                        Horizontal Coordinate (x) in metres
+                    </label>
+                    <input
+                        type="number"
+                        id="xPosition"
+                        placeholder="Example: 3"
+                        step="any">
+                </div>
+
+                <div class="form-group">
+                    <label for="yPosition">
+                        Vertical Coordinate (y) in metres
+                    </label>
+                    <input
+                        type="number"
+                        id="yPosition"
+                        placeholder="Example: 2"
+                        step="any">
+                </div>
+
+                <button id="calculateBtn" type="button">
+                    Calculate Moment
+                </button>
+
+                <button id="resetBtn" type="button" class="reset-btn">
+                    Reset
+                </button>
+
+            </div>
+
+            <div class="diagram-card">
+
+                <h2>Force and Components Diagram</h2>
+
+                <p class="diagram-description">
+                    The force is resolved into horizontal and
+                    vertical components at point P.
+                </p>
+
+                <div class="diagram-area">
+
+                    <svg
+                        id="varignonDiagram"
+                        viewBox="0 0 500 340"
+                        xmlns="http://www.w3.org/2000/svg">
+
+                        <defs>
+                            <marker
+                                id="forceHead"
+                                markerWidth="8"
+                                markerHeight="8"
+                                refX="6"
+                                refY="3"
+                                orient="auto"
+                                markerUnits="strokeWidth">
+                                <path
+                                    d="M0,0 L0,6 L6,3 z"
+                                    fill="#159bc2"/>
+                            </marker>
+
+                            <marker
+                                id="componentHead"
+                                markerWidth="8"
+                                markerHeight="8"
+                                refX="6"
+                                refY="3"
+                                orient="auto"
+                                markerUnits="strokeWidth">
+                                <path
+                                    d="M0,0 L0,6 L6,3 z"
+                                    fill="#e67e22"/>
+                            </marker>
+
+                            <marker
+                                id="positionHead"
+                                markerWidth="8"
+                                markerHeight="8"
+                                refX="6"
+                                refY="3"
+                                orient="auto"
+                                markerUnits="strokeWidth">
+                                <path
+                                    d="M0,0 L0,6 L6,3 z"
+                                    fill="#45c4e8"/>
+                            </marker>
+                        </defs>
+
+                        <!-- Coordinate axes -->
+
+                        <line
+                            x1="65" y1="275"
+                            x2="455" y2="275"
+                            stroke="#172b45"
+                            stroke-width="2"/>
+
+                        <line
+                            x1="90" y1="310"
+                            x2="90" y2="25"
+                            stroke="#172b45"
+                            stroke-width="2"/>
+
+                        <text x="460" y="280" font-size="15" fill="#172b45">X</text>
+                        <text x="77" y="20" font-size="15" fill="#172b45">Y</text>
+
+                        <!-- Origin -->
+
+                        <circle cx="90" cy="275" r="5" fill="#102b49"/>
+                        <text x="70" y="300" font-size="16" fill="#102b49">O</text>
+
+                        <!-- Position vector -->
+
+                        <line
+                            id="positionVector"
+                            x1="90" y1="275"
+                            x2="300" y2="150"
+                            stroke="#45c4e8"
+                            stroke-width="2.5"
+                            stroke-dasharray="7,5"
+                            marker-end="url(#positionHead)"/>
+
+                        <text
+                            id="positionLabel"
+                            x="180" y="225"
+                            font-size="14"
+                            fill="#159bc2">Position vector r</text>
+
+                        <!-- Application point -->
+
+                        <circle
+                            id="applicationPoint"
+                            cx="300"
+                            cy="150"
+                            r="6"
+                            fill="#102b49"/>
+
+                        <text
+                            id="pointLabel"
+                            x="310"
+                            y="150"
+                            font-size="16"
+                            fill="#102b49">P</text>
+
+                        <!-- Horizontal component -->
+
+                        <line
+                            id="fxLine"
+                            x1="300" y1="150"
+                            x2="380" y2="150"
+                            stroke="#e67e22"
+                            stroke-width="3"
+                            marker-end="url(#componentHead)"/>
+
+                        <text
+                            id="fxLabel"
+                            x="340"
+                            y="135"
+                            font-size="15"
+                            fill="#e67e22">Fx</text>
+
+                        <!-- Vertical component -->
+
+                        <line
+                            id="fyLine"
+                            x1="380" y1="150"
+                            x2="380" y2="70"
+                            stroke="#e67e22"
+                            stroke-width="3"
+                            marker-end="url(#componentHead)"/>
+
+                        <text
+                            id="fyLabel"
+                            x="390"
+                            y="85"
+                            font-size="15"
+                            fill="#e67e22">Fy</text>
+
+                        <!-- Resultant force -->
+
+                        <line
+                            id="resultantLine"
+                            x1="300" y1="150"
+                            x2="380" y2="70"
+                            stroke="#159bc2"
+                            stroke-width="4"
+                            marker-end="url(#forceHead)"/>
+
+                        <text
+                            id="resultantLabel"
+                            x="390"
+                            y="55"
+                            font-size="16"
+                            fill="#159bc2">F</text>
+
+                    </svg>
+
+                </div>
+
+                <p class="diagram-note">
+                    Schematic illustration: actual coordinates are
+                    used in calculations; drawing is not to scale.
+                </p>
+
+                <div class="diagram-legend">
+
+                    <span>
+                        <i class="force-color"></i>
+                        Resultant Force
+                    </span>
+
+                    <span>
+                        <i class="component-color"></i>
+                        Components
+                    </span>
+
+                    <span>
+                        <i class="position-color"></i>
+                        Position Vector
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="result-card">
+
+            <h2>Step-by-Step Solution</h2>
+
+            <div id="result">
+                <p>
+                    Enter the numerical values and click
+                    Calculate Moment to see the solution.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="formula-card">
+
+            <h2>Formulas Used</h2>
+
+            <div class="formula">
+                Fx = F cos θ
+            </div>
+
+            <div class="formula">
+                Fy = F sin θ
+            </div>
+
+            <div class="formula">
+                MO = xFy − yFx
+            </div>
+
+            <p>
+                According to Varignon's theorem, the moment of the
+                resultant force about a point is equal to the
+                algebraic sum of the moments of its components
+                about the same point.
+            </p>
+
+            <ul>
+                <li>Fx = Horizontal component of force (N)</li>
+                <li>Fy = Vertical component of force (N)</li>
+                <li>x = Horizontal coordinate (m)</li>
+                <li>y = Vertical coordinate (m)</li>
+                <li>MO = Moment about point O (N·m)</li>
+            </ul>
+
+            <p class="sign-note">
+                Sign convention: Anticlockwise positive (+),
+                Clockwise negative (−).
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 MECH SOLVER | Engineering Mechanics</p>
+    </footer>
+
+    <script src="js/varignons-theorem.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MECH SOLVER | Parallelogram Law</title>
+    <link rel="stylesheet" href="css/parallelogram-law.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">MECH <span>SOLVER</span></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="units.html">Units</a>
+    </nav>
+</header>
+
+<section class="heading">
+    <p>UNIT 1 - FORCE SYSTEM AND ITS RESULTANT</p>
+    <h1>Parallelogram Law of Forces</h1>
+    <p>Find the magnitude and direction of an unknown force using the resultant.</p>
+</section>
+
+<main>
+    <section class="layout">
+
+        <div class="card">
+            <h2>Enter Given Values</h2>
+
+            <label>Known Force P (kN)</label>
+            <input type="number" id="forceP" value="4" min="0" step="any">
+
+            <label>Resultant Force R (kN)</label>
+            <input type="number" id="resultant" value="8" min="0" step="any">
+
+            <label>Angle between P and R (degrees)</label>
+            <input type="number" id="angle" value="60" step="any">
+
+            <button id="solveBtn">Calculate Result</button>
+            <button id="resetBtn" class="reset">Reset Values</button>
+        </div>
+
+        <div class="card">
+            <h2>Force Diagram</h2>
+
+            <svg id="diagram" viewBox="0 0 460 340"
+                 role="img" aria-label="Parallelogram law force diagram">
+
+                <defs>
+                    <marker id="blueArrow" markerWidth="8" markerHeight="8"
+                        refX="6" refY="3" orient="auto">
+                        <path d="M0 0 L0 6 L7 3 Z" fill="#159bd0"/>
+                    </marker>
+
+                    <marker id="orangeArrow" markerWidth="8" markerHeight="8"
+                        refX="6" refY="3" orient="auto">
+                        <path d="M0 0 L0 6 L7 3 Z" fill="#e58b29"/>
+                    </marker>
+
+                    <marker id="greenArrow" markerWidth="8" markerHeight="8"
+                        refX="6" refY="3" orient="auto">
+                        <path d="M0 0 L0 6 L7 3 Z" fill="#249b68"/>
+                    </marker>
+                </defs>
+
+                <g id="drawing"></g>
+            </svg>
+
+            <div class="legend">
+                <span>🔵 Known force P</span>
+                <span>🟠 Unknown force Q</span>
+                <span>🟢 Resultant R</span>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="card solution-card">
+        <h2>Step-by-Step Solution</h2>
+        <p id="status">Enter values to calculate.</p>
+        <div id="solution"></div>
+    </section>
+</main>
+
+<footer>MECH SOLVER | Engineering Mechanics</footer>
+
+<script src="js/parallelogram-law.js"></script>
+</body>
+</html>

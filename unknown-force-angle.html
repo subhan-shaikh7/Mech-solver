@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MECH SOLVER | Unknown Force and Angle</title>
+    <link rel="stylesheet" href="css/unknown-force-angle.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">MECH SOLVER</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="units.html">Units</a>
+        <a href="unit1.html">Unit 1</a>
+    </nav>
+</header>
+
+<main>
+    <section class="heading">
+        <p>UNIT 1 - FORCES & MOMENTS</p>
+        <h1>Unknown Force and Angle</h1>
+        <p>Calculate the unknown force required for equilibrium.</p>
+    </section>
+
+    <section class="calculator">
+        <h2>Enter Known Forces</h2>
+        <p class="info">
+            Enter the magnitude and angle of each known force.
+            Angles are measured anticlockwise from the positive X-axis.
+        </p>
+
+        <div id="forceContainer"></div>
+
+        <div class="buttons">
+            <button type="button" id="addForce" class="add-btn">+ Add Force</button>
+            <button type="button" id="calculateBtn" class="calculate-btn">Calculate Unknown Force</button>
+            <button type="button" id="resetBtn" class="reset-btn">Reset</button>
+        </div>
+    </section>
+
+    <section class="diagram-section">
+        <h2>Force Diagram</h2>
+        <svg id="forceDiagram" viewBox="0 0 600 420">
+            <line x1="40" y1="210" x2="560" y2="210" class="axis"/>
+            <line x1="300" y1="380" x2="300" y2="30" class="axis"/>
+            <text x="565" y="200">X</text>
+            <text x="310" y="35">Y</text>
+            <text x="310" y="225">O</text>
+        </svg>
+    </section>
+
+    <section class="result-section" id="resultSection">
+        <h2>Step-by-Step Solution</h2>
+        <div id="result">
+            <p>Enter the known forces and click Calculate to see the solution.</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 MECH SOLVER | Engineering Mechanics</p>
+</footer>
+
+<script src="js/unknown-force-angle.js"></script>
+</body>
+</html>

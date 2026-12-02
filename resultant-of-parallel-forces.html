@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MECH SOLVER | Resultant of Parallel Forces</title>
+    <link rel="stylesheet" href="css/resultant-of-parallel-forces.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>MECH SOLVER</h2>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="units.html">Units</a>
+                <a href="unit1.html">Unit 1</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="page-heading">
+            <p class="unit-label">UNIT 1 - FORCES &amp; MOMENTS</p>
+            <h1>Resultant of Parallel Forces</h1>
+            <p>Calculate the magnitude, direction and position of the resultant of parallel forces.</p>
+        </section>
+
+        <section class="calculator-card">
+            <div class="section-heading">
+                <h2>Enter Force Details</h2>
+                <p>Add at least two parallel forces. Use positive distances to the right and negative distances to the left of the reference point.</p>
+            </div>
+
+            <div id="forceList" class="force-list"></div>
+
+            <div class="button-row">
+                <button type="button" id="addForceBtn" class="btn btn-secondary">+ Add Force</button>
+                <button type="button" id="calculateBtn" class="btn btn-primary">Calculate Resultant</button>
+                <button type="button" id="resetBtn" class="btn btn-reset">Reset</button>
+            </div>
+
+            <p id="errorMessage" class="error-message" role="alert"></p>
+        </section>
+
+        <section class="diagram-card">
+            <div class="section-heading">
+                <h2>Force Diagram</h2>
+                <p>Vertical arrows show the forces and their positions relative to the reference point O.</p>
+            </div>
+            <div class="diagram-container">
+                <svg id="forceDiagram" viewBox="0 0 800 360" role="img" aria-label="Diagram of parallel forces">
+                    <text x="400" y="180" text-anchor="middle" fill="#64748b">
+                        Force diagram will appear here
+                    </text>
+                </svg>
+            </div>
+            <div class="diagram-legend">
+                <span><i class="legend-up"></i> Upward force</span>
+                <span><i class="legend-down"></i> Downward force</span>
+                <span><i class="legend-result"></i> Resultant force</span>
+            </div>
+        </section>
+
+        <section id="resultSection" class="result-card" hidden>
+            <div class="section-heading">
+                <h2>Step-by-Step Solution</h2>
+                <p>Calculation based on the forces and positions you entered.</p>
+            </div>
+
+            <div id="summary" class="summary-grid"></div>
+
+            <div class="solution-content">
+                <h3>Step 1: Calculate the algebraic sum of vertical forces</h3>
+                <div id="forceCalculation" class="calculation-box"></div>
+
+                <h3>Step 2: Calculate the sum of moments about point O</h3>
+                <div id="momentCalculation" class="calculation-box"></div>
+
+                <h3>Step 3: Calculate the position of the resultant</h3>
+                <div id="positionCalculation" class="calculation-box"></div>
+
+                <div id="finalConclusion" class="final-conclusion"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 MECH SOLVER | Engineering Mechanics</p>
+    </footer>
+
+    <script src="js/resultant-of-parallel-forces.js"></script>
+</body>
+</html>

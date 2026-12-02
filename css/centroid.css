@@ -1,0 +1,295 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f3f6fb;
+    color: #172b45;
+    line-height: 1.7;
+}
+
+/* Header */
+
+header {
+    background: #102b49;
+    color: white;
+    padding: 16px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #45c4e8;
+}
+
+/* Hero Section */
+
+.hero {
+    background: linear-gradient(135deg, #102b49, #174d73);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero > p:first-child {
+    color: #45c4e8;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin: 12px 0;
+}
+
+.hero-text {
+    max-width: 700px;
+    margin: auto;
+    color: #e0edf7;
+}
+
+/* Main Container */
+
+.container {
+    width: 86%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+/* Content Cards */
+
+.content-card {
+    background: white;
+    padding: 28px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    border-left: 5px solid #45c4e8;
+    box-shadow: 0 4px 15px rgba(16, 43, 73, 0.08);
+}
+
+.content-card h2 {
+    color: #102b49;
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+.content-card h3 {
+    color: #174d73;
+    margin: 20px 0 10px;
+}
+
+.content-card p {
+    margin-bottom: 12px;
+}
+
+.content-card ul,
+.content-card ol {
+    padding-left: 25px;
+}
+
+.content-card li {
+    margin-bottom: 8px;
+}
+
+/* Formula Grid */
+
+.formula-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.formula {
+    background: #f1f8fc;
+    border: 1px solid #d5eaf4;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.formula h3 {
+    margin-top: 0;
+    color: #102b49;
+}
+
+.formula p {
+    font-size: 20px;
+    font-weight: bold;
+    color: #087ca5;
+    margin: 5px 0;
+}
+
+.formula small {
+    color: #52677b;
+}
+
+/* Main Formula */
+
+.main-formula {
+    background: #eaf7fc;
+    border: 1px solid #bce6f3;
+    padding: 16px;
+    margin: 12px 0 18px;
+    text-align: center;
+    border-radius: 8px;
+    color: #075d7e;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+/* Tables */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin: 15px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+th,
+td {
+    border: 1px solid #d7e1eb;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #102b49;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f3f7fb;
+}
+
+/* Calculation */
+
+.calculation {
+    background: #f1f8fc;
+    border-radius: 10px;
+    padding: 20px;
+    border-left: 4px solid #45c4e8;
+}
+
+.calculation p {
+    font-size: 19px;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+/* Final Answer */
+
+.answer {
+    background: #e7f8ef;
+    border: 1px solid #a8dfbf;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.answer h3 {
+    color: #176b3b;
+    margin: 0 0 8px;
+}
+
+.answer p {
+    font-size: 24px;
+    font-weight: bold;
+    color: #176b3b;
+    margin: 0;
+}
+
+/* Back Button */
+
+.back-button {
+    text-align: center;
+    margin: 35px 0;
+}
+
+.back-button a {
+    display: inline-block;
+    background: #102b49;
+    color: white;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-button a:hover {
+    background: #45c4e8;
+    color: #102b49;
+}
+
+/* Footer */
+
+footer {
+    background: #102b49;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .content-card {
+        padding: 20px;
+    }
+
+    .formula-grid {
+        grid-template-columns: 1fr;
+    }
+}

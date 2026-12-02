@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MECH SOLVER | Moment of Force</title>
+
+    <link rel="stylesheet" href="css/moment-of-force.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">MECH SOLVER</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="units.html">Units</a>
+            <a href="unit1.html">Unit 1</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-heading">
+            <p class="unit-label">UNIT 1 - FORCES & MOMENTS</p>
+
+            <h1>Moment of Force Calculator</h1>
+
+            <p>
+                Calculate the moment produced by a force about a point
+                using force magnitude and perpendicular distance.
+            </p>
+        </section>
+
+        <section class="calculator-container">
+
+            <div class="input-card">
+
+                <h2>Enter Numerical Values</h2>
+
+                <p class="instruction">
+                    Enter the force and its perpendicular distance
+                    from the reference point.
+                </p>
+
+                <div class="form-group">
+                    <label for="force">Force (F) in Newton (N)</label>
+                    <input
+                        type="number"
+                        id="force"
+                        placeholder="Example: 50"
+                        min="0"
+                        step="any">
+                </div>
+
+                <div class="form-group">
+                    <label for="distance">
+                        Perpendicular Distance (d) in metres (m)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="distance"
+                        placeholder="Example: 2"
+                        min="0"
+                        step="any">
+                </div>
+
+                <div class="form-group">
+                    <label for="direction">Direction of Moment</label>
+
+                    <select id="direction">
+                        <option value="anticlockwise">Anticlockwise</option>
+                        <option value="clockwise">Clockwise</option>
+                    </select>
+                </div>
+
+                <button id="calculateBtn" type="button">
+                    Calculate Moment
+                </button>
+
+                <button id="resetBtn" type="button" class="reset-btn">
+                    Reset
+                </button>
+
+            </div>
+
+            <div class="diagram-card">
+
+                <h2>Moment of Force Diagram</h2>
+
+                <p class="diagram-description">
+                    Illustration of a force producing a moment
+                    about point O.
+                </p>
+
+                <div class="diagram-area">
+                    <svg
+                        id="momentDiagram"
+                        viewBox="0 0 500 320"
+                        xmlns="http://www.w3.org/2000/svg">
+
+                        <line
+                            x1="70" y1="245"
+                            x2="430" y2="245"
+                            stroke="#172b45"
+                            stroke-width="3"/>
+
+                        <circle
+                            cx="130" cy="245"
+                            r="7"
+                            fill="#102b49"/>
+
+                        <text
+                            x="115" y="275"
+                            font-size="18"
+                            fill="#102b49">O</text>
+
+                        <line
+                            x1="130" y1="245"
+                            x2="350" y2="245"
+                            stroke="#45c4e8"
+                            stroke-width="2"
+                            stroke-dasharray="6,5"/>
+
+                        <line
+                            x1="350" y1="245"
+                            x2="350" y2="95"
+                            stroke="#172b45"
+                            stroke-width="3"/>
+
+                        <polygon
+                            points="350,95 341,113 359,113"
+                            fill="#172b45"/>
+
+                        <text
+                            x="365" y="115"
+                            font-size="17"
+                            fill="#172b45">F</text>
+
+                        <line
+                            x1="130" y1="285"
+                            x2="350" y2="285"
+                            stroke="#45c4e8"
+                            stroke-width="2"/>
+
+                        <line
+                            x1="130" y1="278"
+                            x2="130" y2="292"
+                            stroke="#45c4e8"
+                            stroke-width="2"/>
+
+                        <line
+                            x1="350" y1="278"
+                            x2="350" y2="292"
+                            stroke="#45c4e8"
+                            stroke-width="2"/>
+
+                        <text
+                            id="distanceLabel"
+                            x="240" y="310"
+                            text-anchor="middle"
+                            font-size="16"
+                            fill="#102b49">Distance (d)</text>
+
+                        <path
+                            id="momentArc"
+                            d="M 105 205 A 40 40 0 1 1 155 205"
+                            fill="none"
+                            stroke="#e67e22"
+                            stroke-width="4"/>
+
+                        <polygon
+                            id="momentArrow"
+                            points="155,205 143,207 151,217"
+                            fill="#e67e22"/>
+
+                        <text
+                            x="65" y="185"
+                            font-size="15"
+                            fill="#e67e22">Moment</text>
+
+                    </svg>
+                </div>
+
+                <div class="diagram-legend">
+                    <span> <i class="force-color"></i> Applied Force</span>
+                    <span> <i class="distance-color"></i> Distance</span>
+                    <span> <i class="moment-color"></i> Moment</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="result-card" id="resultSection">
+
+            <h2>Step-by-Step Solution</h2>
+
+            <div id="result">
+                <p>
+                    Enter the numerical values and click
+                    Calculate Moment to see the solution.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="formula-card">
+
+            <h2>Formula Used</h2>
+
+            <p class="formula">M = F × d</p>
+
+            <p>
+                Moment of force is the turning effect produced
+                by a force about a point or axis.
+            </p>
+
+            <ul>
+                <li>M = Moment of force (N·m)</li>
+                <li>F = Applied force (N)</li>
+                <li>d = Perpendicular distance (m)</li>
+            </ul>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 MECH SOLVER | Engineering Mechanics</p>
+    </footer>
+
+    <script src="js/moment-of-force.js"></script>
+
+</body>
+</html>

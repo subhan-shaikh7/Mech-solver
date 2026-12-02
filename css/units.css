@@ -1,0 +1,255 @@
+
+/* BASIC RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f7fb;
+    color: #172b45;
+}
+
+/* NAVIGATION BAR */
+header {
+    background: #102b49;
+    padding: 18px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #45c4e8;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #45c4e8;
+}
+
+/* UNIT HERO SECTION */
+.unit-hero {
+    min-height: 320px;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background: linear-gradient(120deg, #102b49, #17628b);
+    color: white;
+}
+
+.unit-hero-content {
+    max-width: 750px;
+}
+
+.tagline {
+    color: #45c4e8;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.unit-hero h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.unit-hero h1 span {
+    color: #45c4e8;
+}
+
+.description {
+    color: #d9e7f1;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* UNIT SELECTION SECTION */
+.units {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.units h2 {
+    font-size: 30px;
+    color: #102b49;
+    margin-bottom: 12px;
+}
+
+.section-description {
+    color: #68798c;
+    margin-bottom: 35px;
+}
+
+/* UNIT CARDS */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.unit-link {
+    display: block;
+    width: 100%;
+    text-decoration: none;
+    color: inherit;
+}
+
+.unit-card {
+    background: white;
+    width: 100%;
+    min-height: 300px;
+    padding: 35px 25px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.unit-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+/* CARD CONTENT */
+.unit-number {
+    color: #45c4e8;
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.unit-card h3 {
+    color: #17628b;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.unit-card h4 {
+    color: #102b49;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.unit-card p {
+    color: #68798c;
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 300px;
+}
+
+/* EXPLORE BUTTON */
+.unit-button {
+    display: inline-block;
+    margin-top: 25px;
+    background: #45c4e8;
+    color: #102b49;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.unit-link:hover .unit-button {
+    background: #102b49;
+    color: white;
+}
+
+/* BACK HOME */
+.back-home {
+    display: inline-block;
+    margin-top: 40px;
+    color: #17628b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-home:hover {
+    color: #45c4e8;
+}
+
+/* FOOTER */
+footer {
+    background: #102b49;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .unit-hero {
+        padding: 50px 8%;
+    }
+
+    .unit-hero h1 {
+        font-size: 32px;
+    }
+
+    .units {
+        padding: 45px 6%;
+    }
+
+    .units h2 {
+        font-size: 25px;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        gap: 20px;
+    }
+
+    .unit-card {
+        min-height: 270px;
+    }
+}

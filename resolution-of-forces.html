@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MECH SOLVER | Resolution of Forces</title>
+
+    <link rel="stylesheet" href="css/resolution-of-forces.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">MECH <span>SOLVER</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="units.html">Units</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="heading">
+            <p>UNIT 1 - FORCE SYSTEM AND ITS RESULTANT</p>
+            <h1>Resolution of Forces</h1>
+            <p>Enter your numerical values and get a complete step-by-step solution.</p>
+        </section>
+
+        <section class="solver-container">
+
+            <div class="input-card">
+                <h2>Enter Numerical Values</h2>
+
+                <div class="field">
+                    <label for="force">Magnitude of Force (F)</label>
+                    <input type="number" id="force" value="60" min="0" step="any">
+                </div>
+
+                <div class="field">
+                    <label for="forceAngle">Force angle (θF)</label>
+                    <input type="number" id="forceAngle" value="0" step="any">
+                </div>
+
+                <div class="field">
+                    <label for="angleU">Direction of axis U (θU)</label>
+                    <input type="number" id="angleU" value="30" step="any">
+                </div>
+
+                <div class="field">
+                    <label for="angleV">Direction of axis V (θV)</label>
+                    <input type="number" id="angleV" value="-30" step="any">
+                </div>
+
+                <p class="hint">
+                    Angles are measured anticlockwise from the positive horizontal axis.
+                </p>
+
+                <button id="solveBtn">Calculate Result</button>
+
+                <button id="resetBtn" class="reset-btn">Reset Values</button>
+            </div>
+
+            <div class="diagram-card">
+                <h2>Force Diagram</h2>
+
+                <svg id="forceDiagram" viewBox="0 0 460 330"
+                    role="img" aria-label="Force and component vector diagram">
+
+                    <defs>
+                        <marker id="arrowBlue" markerWidth="8" markerHeight="8"
+                            refX="6" refY="3" orient="auto">
+                            <path d="M0,0 L0,6 L7,3 z" fill="#159bd0"/>
+                        </marker>
+
+                        <marker id="arrowOrange" markerWidth="8" markerHeight="8"
+                            refX="6" refY="3" orient="auto">
+                            <path d="M0,0 L0,6 L7,3 z" fill="#e58b29"/>
+                        </marker>
+
+                        <marker id="arrowGreen" markerWidth="8" markerHeight="8"
+                            refX="6" refY="3" orient="auto">
+                            <path d="M0,0 L0,6 L7,3 z" fill="#249b68"/>
+                        </marker>
+                    </defs>
+
+                    <line x1="35" y1="165" x2="425" y2="165"
+                        stroke="#9aa8b8" stroke-width="1.5"/>
+
+                    <line x1="230" y1="295" x2="230" y2="25"
+                        stroke="#9aa8b8" stroke-width="1.5"/>
+
+                    <text x="415" y="185" fill="currentColor">X</text>
+                    <text x="242" y="35" fill="currentColor">Y</text>
+
+                    <g id="vectors"></g>
+
+                    <circle cx="230" cy="165" r="4" fill="#102b49"/>
+                </svg>
+
+                <div class="legend">
+                    <span><i class="blue"></i> Force F</span>
+                    <span><i class="orange"></i> Component U</span>
+                    <span><i class="green"></i> Component V</span>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="result-card" id="resultCard">
+
+            <h2>Numerical Solution</h2>
+
+            <p id="status">Enter your values and click Calculate Result.</p>
+
+            <div id="solution"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>MECH SOLVER | Engineering Mechanics</p>
+    </footer>
+
+    <script src="js/resolution-of-forces.js"></script>
+
+</body>
+</html>

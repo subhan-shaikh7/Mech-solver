@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MECH SOLVER | Centroid Notes</title>
+    <link rel="stylesheet" href="css/centroid.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">MECH SOLVER</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="units.html">Units</a>
+            <a href="unit1.html">Unit 1</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <p>UNIT 1 - ENGINEERING MECHANICS</p>
+        <h1>Centroid & Centre of Gravity</h1>
+        <p class="hero-text">
+            Understand the concept, formulas and numerical methods
+            used to find the centroid of different geometrical shapes.
+        </p>
+    </section>
+
+    <main class="container">
+
+        <section class="content-card">
+            <h2>1. Introduction to Centroid</h2>
+            <p>
+                The centroid is the geometrical centre of a plane area.
+                It is the point at which the entire area of a figure
+                may be considered to be concentrated.
+            </p>
+            <p>
+                For a symmetrical and uniform geometrical shape, the
+                centroid lies at its centre of symmetry.
+            </p>
+        </section>
+
+        <section class="content-card">
+            <h2>2. Centre of Gravity</h2>
+            <p>
+                The centre of gravity is the point through which the
+                entire weight of a body is considered to act,
+                irrespective of its position.
+            </p>
+            <p>
+                For a homogeneous body of uniform density in a uniform
+                gravitational field, the centre of gravity coincides
+                with its centroid.
+            </p>
+        </section>
+
+        <section class="content-card">
+            <h2>3. Difference Between Centroid and Centre of Gravity</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <tr>
+                        <th>Centroid</th>
+                        <th>Centre of Gravity</th>
+                    </tr>
+                    <tr>
+                        <td>It is the geometrical centre of an area.</td>
+                        <td>It is the point through which the total weight acts.</td>
+                    </tr>
+                    <tr>
+                        <td>It is related to plane areas and geometrical shapes.</td>
+                        <td>It is related to the weight of a body.</td>
+                    </tr>
+                    <tr>
+                        <td>It depends on the shape of the area.</td>
+                        <td>It depends on the distribution of mass and gravity.</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <section class="content-card">
+            <h2>4. Important Centroid Formulas</h2>
+
+            <div class="formula-grid">
+
+                <div class="formula">
+                    <h3>Rectangle</h3>
+                    <p>x̄ = b / 2</p>
+                    <p>ȳ = h / 2</p>
+                </div>
+
+                <div class="formula">
+                    <h3>Triangle</h3>
+                    <p>x̄ = b / 2</p>
+                    <p>ȳ = h / 3</p>
+                    <small>Measured from the base for a triangle with its apex above the base.</small>
+                </div>
+
+                <div class="formula">
+                    <h3>Circle</h3>
+                    <p>x̄ = 0</p>
+                    <p>ȳ = 0</p>
+                    <small>Measured from the centre of the circle.</small>
+                </div>
+
+                <div class="formula">
+                    <h3>Semicircle</h3>
+                    <p>x̄ = 0</p>
+                    <p>ȳ = 4r / 3π</p>
+                    <small>Measured from the diameter towards the curved portion.</small>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="content-card">
+            <h2>5. Centroid of Composite Areas</h2>
+
+            <p>
+                A composite area is a figure made up of two or more
+                simple geometrical shapes such as rectangles,
+                triangles and circles.
+            </p>
+
+            <p>
+                To calculate the centroid of a composite area, divide
+                the given figure into simple shapes and calculate the
+                centroid of each individual shape.
+            </p>
+
+            <h3>Formula for X-coordinate</h3>
+            <div class="main-formula">
+                x̄ = Σ(Aᵢ xᵢ) / ΣAᵢ
+            </div>
+
+            <h3>Formula for Y-coordinate</h3>
+            <div class="main-formula">
+                ȳ = Σ(Aᵢ yᵢ) / ΣAᵢ
+            </div>
+
+            <p>
+                Where:
+            </p>
+
+            <ul>
+                <li>Aᵢ = Area of each individual shape</li>
+                <li>xᵢ = X-coordinate of its centroid</li>
+                <li>yᵢ = Y-coordinate of its centroid</li>
+                <li>x̄ = X-coordinate of the composite centroid</li>
+                <li>ȳ = Y-coordinate of the composite centroid</li>
+            </ul>
+
+            <p>
+                <strong>Note:</strong> Holes or cut-out portions are
+                treated as negative areas.
+            </p>
+        </section>
+
+        <section class="content-card">
+            <h2>6. Steps to Find the Centroid</h2>
+
+            <ol>
+                <li>Divide the given figure into simple geometrical shapes.</li>
+                <li>Select suitable reference axes (X-axis and Y-axis).</li>
+                <li>Calculate the area of each individual shape.</li>
+                <li>Find the centroid coordinates of each shape.</li>
+                <li>Calculate Aᵢxᵢ and Aᵢyᵢ for every shape.</li>
+                <li>Find the total area and the sum of moments.</li>
+                <li>Apply the centroid formulas to calculate x̄ and ȳ.</li>
+            </ol>
+        </section>
+
+        <section class="content-card">
+            <h2>7. Solved Numerical Example</h2>
+
+            <h3>Problem:</h3>
+            <p>
+                A T-section consists of a rectangular flange of
+                120 mm × 20 mm and a rectangular web of 20 mm × 100 mm.
+                The web is centrally placed below the flange.
+                Find the centroid from the bottom of the section.
+            </p>
+
+            <h3>Step 1: Divide the section into two rectangles</h3>
+
+            <div class="table-wrapper">
+                <table>
+                    <tr>
+                        <th>Part</th>
+                        <th>Area (mm²)</th>
+                        <th>y-coordinate (mm)</th>
+                        <th>A × y</th>
+                    </tr>
+                    <tr>
+                        <td>Web</td>
+                        <td>20 × 100 = 2000</td>
+                        <td>50</td>
+                        <td>100000</td>
+                    </tr>
+                    <tr>
+                        <td>Flange</td>
+                        <td>120 × 20 = 2400</td>
+                        <td>110</td>
+                        <td>264000</td>
+                    </tr>
+                    <tr>
+                        <th>Total</th>
+                        <th>4400</th>
+                        <th>-</th>
+                        <th>364000</th>
+                    </tr>
+                </table>
+            </div>
+
+            <h3>Step 2: Apply the centroid formula</h3>
+
+            <div class="calculation">
+                <p>ȳ = Σ(Aᵢyᵢ) / ΣAᵢ</p>
+                <p>ȳ = 364000 / 4400</p>
+                <p>ȳ = 82.73 mm</p>
+            </div>
+
+            <h3>Step 3: Final Answer</h3>
+
+            <div class="answer">
+                <h3>Centroid from bottom</h3>
+                <p>ȳ = 82.73 mm</p>
+            </div>
+        </section>
+
+        <section class="content-card">
+            <h2>8. Applications of Centroid</h2>
+
+            <ul>
+                <li>Finding the geometrical centre of structural sections.</li>
+                <li>Designing beams, columns and other structures.</li>
+                <li>Analysing composite cross-sections.</li>
+                <li>Determining the balance point of plane areas.</li>
+                <li>Engineering design and structural analysis.</li>
+            </ul>
+        </section>
+
+        <div class="back-button">
+            <a href="unit1.html">← Back to Unit 1</a>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 MECH SOLVER | Engineering Mechanics</p>
+    </footer>
+
+</body>
+</html>

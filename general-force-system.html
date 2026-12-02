@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MECH SOLVER | General Force System</title>
+    <link rel="stylesheet" href="css/general-force-system.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">MECH SOLVER</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="units.html">Units</a>
+            <a href="unit1.html">Unit 1</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-heading">
+            <p class="unit-label">UNIT 1 - FORCES & MOMENTS</p>
+            <h1>General Force System</h1>
+            <p>Calculate the resultant force and resultant moment of multiple forces.</p>
+        </section>
+
+        <section class="calculator-layout">
+
+            <div class="card input-card">
+                <h2>Enter Force Details</h2>
+                <p class="hint">
+                    Enter force magnitude, angle, and the coordinates of its point of application.
+                </p>
+
+                <div class="force-heading">
+                    <span>Force</span>
+                    <span>Magnitude (N)</span>
+                    <span>Angle (°)</span>
+                    <span>X (m)</span>
+                    <span>Y (m)</span>
+                    <span>Action</span>
+                </div>
+
+                <div id="forceInputs"></div>
+
+                <div class="button-row">
+                    <button type="button" id="addForceBtn" class="secondary-btn">+ Add Force</button>
+                    <button type="button" id="calculateBtn" class="primary-btn">Calculate Result</button>
+                    <button type="button" id="resetBtn" class="reset-btn">Reset</button>
+                </div>
+
+                <p class="note">
+                    Angle is measured anticlockwise from the positive X-axis.
+                    Maximum 10 forces are allowed.
+                </p>
+                <p id="errorMessage" class="error-message"></p>
+            </div>
+
+            <div class="card diagram-card">
+                <h2>Force Diagram</h2>
+                <p class="hint">Diagram updates when you calculate.</p>
+                <div class="diagram-container">
+                    <svg id="forceDiagram" viewBox="0 0 600 420"
+                         role="img" aria-label="General force system diagram">
+                        <defs>
+                            <marker id="forceArrow" markerWidth="9" markerHeight="9"
+                                refX="7" refY="3" orient="auto">
+                                <path d="M0,0 L0,6 L8,3 z" fill="#e45757"></path>
+                            </marker>
+                            <marker id="resultArrow" markerWidth="10" markerHeight="10"
+                                refX="8" refY="3" orient="auto">
+                                <path d="M0,0 L0,6 L9,3 z" fill="#16865b"></path>
+                            </marker>
+                        </defs>
+                        <line x1="50" y1="210" x2="550" y2="210" class="axis"/>
+                        <line x1="300" y1="30" x2="300" y2="390" class="axis"/>
+                        <text x="555" y="200" class="axis-label">X</text>
+                        <text x="310" y="35" class="axis-label">Y</text>
+                        <text x="310" y="225" class="origin-label">O</text>
+                    </svg>
+                </div>
+                <p class="diagram-legend">
+                    <span class="legend-force">Red: Applied forces</span>
+                    <span class="legend-result">Green: Resultant force</span>
+                </p>
+            </div>
+
+        </section>
+
+        <section class="card result-card" id="resultSection">
+            <h2>Step-by-Step Solution</h2>
+            <div id="resultContent">
+                <p class="placeholder">
+                    Enter the force details and click Calculate Result to see the complete solution.
+                </p>
+            </div>
+        </section>
+
+        <section class="formula-card">
+            <h2>Formula Used</h2>
+            <div class="formula-grid">
+                <div>
+                    <h3>Force Components</h3>
+                    <p>Fx = F cos θ</p>
+                    <p>Fy = F sin θ</p>
+                </div>
+                <div>
+                    <h3>Resultant Force</h3>
+                    <p>ΣFx = Σ(Fx)</p>
+                    <p>ΣFy = Σ(Fy)</p>
+                    <p>R = √[(ΣFx)² + (ΣFy)²]</p>
+                </div>
+                <div>
+                    <h3>Moment About O</h3>
+                    <p>M = x(Fy) − y(Fx)</p>
+                    <p>ΣM = Sum of all moments</p>
+                </div>
+            </div>
+            <p class="sign-note">
+                Sign convention: Anticlockwise moment is positive (+), clockwise moment is negative (−).
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>MECH SOLVER | Engineering Mechanics Project</p>
+    </footer>
+
+    <script src="js/general-force-system.js"></script>
+</body>
+</html>

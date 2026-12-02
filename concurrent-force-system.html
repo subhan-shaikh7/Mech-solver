@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MECH SOLVER | Concurrent Force System</title>
+    <link rel="stylesheet" href="css/concurrent-force-system.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">MECH <span>SOLVER</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="units.html">Units</a>
+            <a href="unit1.html">Unit 1</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="heading">
+            <p>UNIT 1 - FORCE SYSTEM AND ITS RESULTANT</p>
+            <h1>Concurrent Force System</h1>
+            <p>
+                Enter forces using the same angle-reference method
+                used in your Engineering Mechanics notebook.
+            </p>
+        </section>
+
+        <section class="instructions">
+            <h2>How to Enter Angles</h2>
+            <p>
+                First select the reference axis from which the angle
+                is measured. Then select whether the angle is measured
+                clockwise or anticlockwise from that axis.
+            </p>
+            <p>
+                Example: 20 N at 65° anticlockwise from +Y-axis
+                means select +Y-axis, anticlockwise, and enter 65°.
+            </p>
+        </section>
+
+        <section class="solver-container">
+
+            <div class="input-card">
+                <h2>Enter Numerical Values</h2>
+
+                <div id="forceInputs">
+
+                    <div class="force-row">
+                        <h3>Force 1 (F1)</h3>
+
+                        <div class="field">
+                            <label>Magnitude of Force (N)</label>
+                            <input type="number" class="force-value"
+                                value="50" min="0" step="any">
+                        </div>
+
+                        <div class="field">
+                            <label>Angle (degrees)</label>
+                            <input type="number" class="force-angle"
+                                value="0" min="0" max="90" step="any">
+                        </div>
+
+                        <div class="field">
+                            <label>Angle measured from</label>
+                            <select class="reference-axis">
+                                <option value="0">Positive X-axis (+X)</option>
+                                <option value="90">Positive Y-axis (+Y)</option>
+                                <option value="180">Negative X-axis (-X)</option>
+                                <option value="270">Negative Y-axis (-Y)</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label>Angle direction</label>
+                            <select class="angle-side">
+                                <option value="ccw">Anticlockwise</option>
+                                <option value="cw">Clockwise</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="force-row">
+                        <h3>Force 2 (F2)</h3>
+
+                        <div class="field">
+                            <label>Magnitude of Force (N)</label>
+                            <input type="number" class="force-value"
+                                value="40" min="0" step="any">
+                        </div>
+
+                        <div class="field">
+                            <label>Angle (degrees)</label>
+                            <input type="number" class="force-angle"
+                                value="0" min="0" max="90" step="any">
+                        </div>
+
+                        <div class="field">
+                            <label>Angle measured from</label>
+                            <select class="reference-axis">
+                                <option value="0">Positive X-axis (+X)</option>
+                                <option value="90" selected>Positive Y-axis (+Y)</option>
+                                <option value="180">Negative X-axis (-X)</option>
+                                <option value="270">Negative Y-axis (-Y)</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label>Angle direction</label>
+                            <select class="angle-side">
+                                <option value="ccw">Anticlockwise</option>
+                                <option value="cw">Clockwise</option>
+                            </select>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button type="button" id="addForceBtn" class="add-btn">
+                    + Add Another Force
+                </button>
+
+                <p class="hint">
+                    Use angles between 0° and 90°. For other directions,
+                    select the appropriate reference axis.
+                </p>
+
+                <button type="button" id="solveBtn">
+                    Calculate Result
+                </button>
+
+                <button type="button" id="resetBtn" class="reset-btn">
+                    Reset Values
+                </button>
+            </div>
+
+            <div class="diagram-card">
+                <h2>Force Diagram</h2>
+
+                <svg id="forceDiagram" viewBox="0 0 460 360"
+                    role="img" aria-label="Concurrent force diagram">
+
+                    <defs>
+                        <marker id="arrowAxis"
+                            markerWidth="8" markerHeight="8"
+                            refX="6" refY="3" orient="auto">
+                            <path d="M0,0 L0,6 L7,3 z" fill="#9aa8b8"/>
+                        </marker>
+                    </defs>
+
+                    <line x1="25" y1="180" x2="435" y2="180"
+                        stroke="#9aa8b8" stroke-width="1.5"
+                        marker-end="url(#arrowAxis)"/>
+
+                    <line x1="230" y1="335" x2="230" y2="20"
+                        stroke="#9aa8b8" stroke-width="1.5"
+                        marker-end="url(#arrowAxis)"/>
+
+                    <text x="420" y="200" fill="currentColor">X</text>
+                    <text x="242" y="30" fill="currentColor">Y</text>
+
+                    <g id="vectors"></g>
+
+                    <circle cx="230" cy="180" r="4" fill="#102b49"/>
+                </svg>
+
+                <div class="legend">
+                    <span><i class="blue"></i> Applied Forces</span>
+                    <span><i class="purple"></i> Resultant</span>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="result-card" id="resultCard">
+            <h2>Numerical Solution</h2>
+            <p id="status">Enter your forces and click Calculate Result.</p>
+            <div id="solution"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>MECH SOLVER | Engineering Mechanics</p>
+    </footer>
+
+    <script src="js/concurrent-force-system.js"></script>
+
+</body>
+</html>

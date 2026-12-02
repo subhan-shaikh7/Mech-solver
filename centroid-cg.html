@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MECH SOLVER | Centroid and Centre of Gravity</title>
+    <link rel="stylesheet" href="css/centroid-cg.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">MECH SOLVER</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="units.html">Units</a>
+        <a href="unit1.html">Unit 1</a>
+    </nav>
+</header>
+
+<main>
+    <section class="heading">
+        <p>UNIT 1 - CENTROID</p>
+        <h1>Centroid and Centre of Gravity</h1>
+        <p>Find the centroid of a composite area using standard shapes.</p>
+    </section>
+
+    <section class="info-card">
+        <h2>How to use this calculator</h2>
+        <p>
+            Add the shapes that form your composite section. Enter their
+            dimensions and reference coordinates. For holes or cut-outs,
+            select the negative area option.
+        </p>
+        <p>
+            All dimensions must use the same unit, such as mm or m.
+            The origin is at the bottom-left reference point.
+        </p>
+    </section>
+
+    <section class="calculator">
+        <h2>Enter Composite Shapes</h2>
+
+        <div id="shapeContainer"></div>
+
+        <div class="buttons">
+            <button type="button" id="addShape" class="add-btn">
+                + Add Shape
+            </button>
+
+            <button type="button" id="calculateBtn" class="calculate-btn">
+                Calculate Centroid
+            </button>
+
+            <button type="button" id="resetBtn" class="reset-btn">
+                Reset
+            </button>
+        </div>
+    </section>
+
+    <section class="diagram-section">
+        <h2>Composite Area Diagram</h2>
+        <p class="info">
+            The diagram shows the entered shapes and the calculated centroid.
+        </p>
+
+        <svg id="centroidDiagram" viewBox="0 0 650 440">
+            <text x="325" y="215" text-anchor="middle">
+                Your diagram will appear here.
+            </text>
+        </svg>
+
+        <div class="legend">
+            <span><i class="solid-key"></i> Positive area</span>
+            <span><i class="hole-key"></i> Negative area / hole</span>
+            <span><i class="centroid-key"></i> Final centroid</span>
+        </div>
+    </section>
+
+    <section class="result-section">
+        <h2>Step-by-Step Solution</h2>
+
+        <div id="result">
+            <p>Enter the shapes and click Calculate Centroid.</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 MECH SOLVER | Engineering Mechanics</p>
+</footer>
+
+<script src="js/centroid-cg.js"></script>
+</body>
+</html>

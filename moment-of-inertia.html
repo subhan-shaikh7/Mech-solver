@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MECH SOLVER | Moment of Inertia</title>
+    <link rel="stylesheet" href="css/moment-of-inertia.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">MECH SOLVER</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="units.html">Units</a>
+        <a href="unit1.html">Unit 1</a>
+    </nav>
+</header>
+
+<main>
+    <section class="heading">
+        <p>UNIT 1 - CENTROID AND MOMENT OF INERTIA</p>
+        <h1>Moment of Inertia Calculator</h1>
+        <p>Solve standard and composite engineering sections step by step.</p>
+    </section>
+
+    <section class="calculator">
+        <h2>Select Section Type</h2>
+
+        <div class="field">
+            <label for="sectionType">Section Type</label>
+            <select id="sectionType">
+                <option value="tee">T-Section</option>
+                <option value="angle">L-Section</option>
+                <option value="ibeam">I-Section</option>
+                <option value="hollow">Hollow Rectangular Section</option>
+                <option value="triangle">Triangular Section</option>
+            </select>
+        </div>
+
+        <div id="sectionDescription" class="description"></div>
+
+        <h2 class="dimension-heading">Enter Dimensions</h2>
+        <p class="info">Enter all dimensions in the same unit, such as mm.</p>
+
+        <div id="dimensionFields" class="dimension-grid"></div>
+
+        <div class="buttons">
+            <button type="button" id="calculateBtn" class="calculate-btn">
+                Calculate Moment of Inertia
+            </button>
+            <button type="button" id="resetBtn" class="reset-btn">
+                Reset
+            </button>
+        </div>
+    </section>
+
+    <section class="diagram-section">
+        <h2>Section Diagram</h2>
+        <svg id="sectionDiagram" viewBox="0 0 650 440">
+            <text x="325" y="215" text-anchor="middle">
+                Section diagram will appear here.
+            </text>
+        </svg>
+        <div class="legend">
+            <span><i class="section-key"></i> Section</span>
+            <span><i class="axis-key"></i> Centroidal axes</span>
+        </div>
+    </section>
+
+    <section class="result-section">
+        <h2>Step-by-Step Solution</h2>
+        <div id="result">
+            <p>Select a section, enter its dimensions and click Calculate.</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 MECH SOLVER | Engineering Mechanics</p>
+</footer>
+
+<script src="js/moment-of-inertia.js"></script>
+</body>
+</html>

@@ -1,0 +1,416 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f3f6fb;
+    color: #172b45;
+}
+
+header {
+    background: #102b49;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #45c4e8;
+}
+
+main {
+    width: 90%;
+    max-width: 1250px;
+    margin: 35px auto;
+}
+
+.page-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.unit-label {
+    color: #159ac0;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.page-heading h1 {
+    font-size: 34px;
+    color: #102b49;
+    margin-bottom: 10px;
+}
+
+.page-heading p:last-child {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.calculator-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 22px;
+    align-items: start;
+}
+
+.card,
+.formula-card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(16, 43, 73, 0.08);
+}
+
+.card h2,
+.formula-card h2 {
+    color: #102b49;
+    margin-bottom: 12px;
+    font-size: 22px;
+}
+
+.hint {
+    color: #718096;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.force-heading,
+.force-row {
+    display: grid;
+    grid-template-columns: 55px repeat(4, minmax(55px, 1fr)) 55px;
+    gap: 7px;
+    align-items: center;
+}
+
+.force-heading {
+    color: #52657c;
+    font-size: 11px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.force-row {
+    margin-bottom: 12px;
+}
+
+.force-name {
+    font-weight: bold;
+    color: #159ac0;
+    text-align: center;
+    font-size: 14px;
+}
+
+.force-row input {
+    width: 100%;
+    min-width: 0;
+    padding: 10px 5px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    outline: none;
+    font-size: 13px;
+    text-align: center;
+}
+
+.force-row input:focus {
+    border-color: #45c4e8;
+    box-shadow: 0 0 0 2px rgba(69, 196, 232, 0.15);
+}
+
+.remove-btn {
+    border: none;
+    background: #ffe5e5;
+    color: #c62828;
+    padding: 9px 5px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.remove-btn:hover {
+    background: #ffcaca;
+}
+
+.button-row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 22px;
+}
+
+button {
+    border: none;
+    border-radius: 7px;
+    padding: 12px 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.primary-btn {
+    background: #102b49;
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #19436e;
+}
+
+.secondary-btn {
+    background: #45c4e8;
+    color: #102b49;
+}
+
+.secondary-btn:hover {
+    background: #24b3dc;
+}
+
+.reset-btn {
+    background: #e8edf4;
+    color: #334155;
+}
+
+.reset-btn:hover {
+    background: #d8e0eb;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.note {
+    margin-top: 18px;
+    font-size: 12px;
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.error-message {
+    color: #c62828;
+    font-size: 13px;
+    margin-top: 12px;
+    line-height: 1.5;
+}
+
+.diagram-container {
+    width: 100%;
+    overflow: hidden;
+}
+
+#forceDiagram {
+    width: 100%;
+    display: block;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+}
+
+.axis {
+    stroke: #94a3b8;
+    stroke-width: 1.5;
+}
+
+.axis-label,
+.origin-label {
+    fill: #475569;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.diagram-legend {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+.legend-force {
+    color: #d94848;
+}
+
+.legend-result {
+    color: #16865b;
+}
+
+.result-card {
+    margin-top: 25px;
+    min-height: 150px;
+}
+
+.placeholder {
+    color: #718096;
+    line-height: 1.7;
+    padding: 10px 0;
+}
+
+.solution-block {
+    border-left: 4px solid #45c4e8;
+    padding: 15px 18px;
+    margin: 18px 0;
+    background: #f8fafc;
+    border-radius: 0 8px 8px 0;
+}
+
+.solution-block h3 {
+    color: #102b49;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.solution-block p {
+    line-height: 1.8;
+    color: #334155;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.answer-box {
+    background: #eaf8fc;
+    border: 1px solid #b8eaf5;
+    padding: 18px;
+    border-radius: 9px;
+    margin-top: 18px;
+}
+
+.answer-box h3 {
+    color: #102b49;
+    margin-bottom: 10px;
+}
+
+.answer-box p {
+    line-height: 1.8;
+    font-weight: bold;
+}
+
+.formula-card {
+    margin-top: 25px;
+}
+
+.formula-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 18px;
+}
+
+.formula-grid div {
+    background: #f3f6fb;
+    padding: 18px;
+    border-radius: 8px;
+}
+
+.formula-grid h3 {
+    color: #159ac0;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.formula-grid p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #334155;
+}
+
+.sign-note {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 18px;
+    line-height: 1.6;
+}
+
+footer {
+    background: #102b49;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+    font-size: 13px;
+}
+
+@media (max-width: 900px) {
+    .calculator-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    main {
+        width: 94%;
+    }
+
+    header {
+        padding: 16px 5%;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .page-heading h1 {
+        font-size: 27px;
+    }
+
+    .card,
+    .formula-card {
+        padding: 17px;
+    }
+
+    .force-heading,
+    .force-row {
+        grid-template-columns: 38px repeat(4, minmax(42px, 1fr)) 38px;
+        gap: 4px;
+    }
+
+    .force-heading {
+        font-size: 9px;
+    }
+
+    .force-row input {
+        padding: 9px 2px;
+        font-size: 11px;
+    }
+
+    .remove-btn {
+        padding: 8px 2px;
+        font-size: 11px;
+    }
+
+    .button-row button {
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .formula-grid {
+        grid-template-columns: 1fr;
+    }
+}

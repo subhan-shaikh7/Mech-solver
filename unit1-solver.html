@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 1 Numerical Solver | MECH SOLVER</title>
+    <link rel="stylesheet" href="css/unit1-solver.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>MECH <span>SOLVER</span></h2>
+        <a href="unit1.html">Back to Unit 1</a>
+    </nav>
+
+    <section class="hero">
+        <h1>Unit 1 Numerical Solver</h1>
+        <p>Multiple Concurrent Forces Calculator</p>
+    </section>
+
+    <main class="container">
+
+        <section class="calculator">
+            <h2>Resultant of Concurrent Forces</h2>
+            <p>
+                Enter the magnitude and direction angle of each force.
+                Angles are measured anticlockwise from the positive X-axis.
+            </p>
+
+            <div class="table-heading">
+                <span>Force</span>
+                <span>Magnitude (N)</span>
+                <span>Angle (°)</span>
+                <span>Action</span>
+            </div>
+
+            <div id="forceInputs"></div>
+
+            <div class="actions">
+                <button class="add-btn" onclick="addForce()">
+                    + Add Another Force
+                </button>
+
+                <button class="solve-btn" onclick="solveForces()">
+                    Solve Numerical
+                </button>
+            </div>
+
+            <div id="result" class="result">
+                <h3>Your Solution Will Appear Here</h3>
+                <p>Add your forces and click Solve Numerical.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/unit1-solver.js"></script>
+</body>
+</html>

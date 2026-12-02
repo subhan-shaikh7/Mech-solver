@@ -1,0 +1,198 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f3f6fb;
+    color: #15385b;
+}
+
+.navbar {
+    background: #123b60;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar span {
+    color: #42c5e8;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    background: linear-gradient(120deg, #123b60, #17658a);
+    color: white;
+    padding: 50px 8%;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    color: #dcecf7;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.calculator {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.calculator h2 {
+    margin-bottom: 12px;
+}
+
+.calculator > p {
+    color: #667788;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.table-heading,
+.force-row {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1.5fr 90px;
+    gap: 12px;
+    align-items: center;
+}
+
+.table-heading {
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.force-row {
+    margin-bottom: 12px;
+}
+
+.force-row input {
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccd6e0;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.force-name {
+    font-weight: bold;
+    color: #087eaa;
+}
+
+.remove-btn {
+    background: #ffe9e9;
+    color: #c62828;
+    border: none;
+    border-radius: 7px;
+    padding: 11px 5px;
+    cursor: pointer;
+}
+
+.actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.actions button {
+    flex: 1;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.add-btn {
+    background: #17658a;
+}
+
+.solve-btn {
+    background: #087eaa;
+}
+
+.add-btn:hover,
+.solve-btn:hover {
+    opacity: 0.88;
+}
+
+.result {
+    margin-top: 30px;
+    padding: 22px;
+    background: #eef8fc;
+    border-radius: 10px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+}
+
+.result h3 {
+    color: #087eaa;
+    margin-bottom: 12px;
+}
+
+.result h4 {
+    margin-top: 18px;
+    color: #123b60;
+}
+
+.result p {
+    margin-bottom: 5px;
+}
+
+.final-answer {
+    margin-top: 18px;
+    padding: 15px;
+    background: #dff5e8;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+@media (max-width: 650px) {
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .calculator {
+        padding: 18px;
+    }
+
+    .table-heading,
+    .force-row {
+        grid-template-columns: 65px 1fr 1fr 65px;
+        gap: 6px;
+        font-size: 12px;
+    }
+
+    .force-row input {
+        padding: 10px 5px;
+        font-size: 13px;
+    }
+
+    .remove-btn {
+        font-size: 11px;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+}

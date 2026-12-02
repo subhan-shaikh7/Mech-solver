@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numerical Solver | MECH SOLVER</title>
+    <link rel="stylesheet" href="css/numerical-solver.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>MECH <span>SOLVER</span></h2>
+        <a href="index.html">Home</a>
+    </nav>
+
+    <section class="hero">
+        <p class="tagline">ENGINEERING MECHANICS</p>
+        <h1>Numerical <span>Solver</span></h1>
+        <p>
+            Select your unit and numerical topic.
+            Get step-by-step solutions with engineering diagrams.
+        </p>
+    </section>
+
+    <main class="container">
+
+        <section class="unit-section">
+            <h2>Select Your Unit</h2>
+            <p class="subtitle">Choose the unit whose numerical you want to solve.</p>
+
+            <div class="unit-grid">
+                <button class="unit-card active" onclick="selectUnit(1, this)">
+                    <span>UNIT 1</span>
+                    <h3>Force System</h3>
+                    <p>Forces, moments, centroid and moment of inertia</p>
+                </button>
+
+                <button class="unit-card" onclick="selectUnit(2, this)">
+                    <span>UNIT 2</span>
+                    <h3>Static Equilibrium</h3>
+                    <p>Beams, loads, supports and reactions</p>
+                </button>
+            </div>
+        </section>
+
+        <section class="topics-section">
+            <h2 id="topicHeading">Unit 1 Numerical Topics</h2>
+            <p class="subtitle">Select a numerical type to continue.</p>
+
+            <div class="topic-grid" id="topicGrid"></div>
+        </section>
+
+        <section class="selected-section" id="selectedSection">
+            <h2 id="selectedTitle">Choose a Numerical Topic</h2>
+            <p id="selectedDescription">
+                Your selected numerical topic will appear here.
+            </p>
+            <div class="notice">
+                Detailed calculator, diagram and step-by-step solution
+                will be added topic by topic.
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 MECH SOLVER | Engineering Mechanics</p>
+    </footer>
+
+    <script src="js/numerical-solver.js"></script>
+</body>
+</html>

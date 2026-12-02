@@ -1,0 +1,663 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MECH SOLVER | Unit 2</title>
+
+    <link rel="stylesheet" href="css/unit2.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                MECH <span>SOLVER</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="units.html">Units</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="tagline">ENGINEERING MECHANICS</p>
+
+            <h1>
+                Unit 2
+                <span>Static Equilibrium</span>
+            </h1>
+
+            <p class="description">
+                Understand free body diagrams, equilibrium equations,
+                loads, beams, supports and reactions with easy explanations
+                and complete step-by-step solutions.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- TOPIC CARDS -->
+    <section class="topics">
+
+        <h2>Explore Unit 2 Topics</h2>
+
+        <p class="section-description">
+            Click on any card to read its detailed explanation.
+        </p>
+
+        <div class="topic-container">
+
+            <!-- TOPIC 1 -->
+            <details class="topic-card">
+                <summary>
+                    <span class="topic-number">01</span>
+                    <span class="topic-title">UDL and UVL – Conversion into Point Load</span>
+                    <span class="arrow">⌄</span>
+                </summary>
+
+                <div class="answer">
+
+                    <h3>1. Uniformly Distributed Load (UDL)</h3>
+
+                    <p>
+                        A uniformly distributed load is a load which acts
+                        continuously over a particular length of a beam
+                        with constant intensity throughout its length.
+                    </p>
+
+                    <p>
+                        It is generally represented by w and its unit is
+                        N/m or kN/m.
+                    </p>
+
+                    <h3>Equivalent Point Load for UDL</h3>
+
+                    <p>
+                        The equivalent point load is equal to the total
+                        area of the load diagram. It acts at the centre
+                        of the loaded length.
+                    </p>
+
+                    <div class="formula">
+                        W = w × L
+                    </div>
+
+                    <div class="formula">
+                        Position = L / 2
+                    </div>
+
+                    <h3>Example</h3>
+
+                    <p>
+                        A beam of length 4 m carries a UDL of 5 kN/m.
+                        Find its equivalent point load.
+                    </p>
+
+                    <p><b>Given:</b> w = 5 kN/m, L = 4 m</p>
+
+                    <div class="formula">
+                        W = w × L
+                    </div>
+
+                    <div class="formula">
+                        W = 5 × 4 = 20 kN
+                    </div>
+
+                    <p>
+                        The equivalent point load is 20 kN and acts
+                        at the midpoint, which is 2 m from either end.
+                    </p>
+
+                    <h3>2. Uniformly Varying Load (UVL)</h3>
+
+                    <p>
+                        A uniformly varying load is a load whose intensity
+                        changes uniformly along the length of a beam.
+                        Its load diagram is triangular when the intensity
+                        varies from zero to a maximum value.
+                    </p>
+
+                    <h3>Equivalent Point Load for Triangular UVL</h3>
+
+                    <p>
+                        The equivalent point load is equal to the area
+                        of the triangular load diagram.
+                    </p>
+
+                    <div class="formula">
+                        W = ½ × w × L
+                    </div>
+
+                    <p>
+                        The resultant acts at a distance of L/3 from
+                        the end having maximum load intensity, or 2L/3
+                        from the zero-load end.
+                    </p>
+
+                    <h3>Example</h3>
+
+                    <p>
+                        A beam of length 6 m carries a triangular load
+                        varying from zero to 8 kN/m. Find the equivalent
+                        point load.
+                    </p>
+
+                    <div class="formula">
+                        W = ½ × 8 × 6 = 24 kN
+                    </div>
+
+                    <div class="formula">
+                        Position = 6 / 3 = 2 m
+                    </div>
+
+                    <p>
+                        Therefore, the equivalent point load is 24 kN,
+                        acting 2 m from the maximum intensity end.
+                    </p>
+
+                </div>
+            </details>
+
+            <!-- TOPIC 2 -->
+            <details class="topic-card">
+                <summary>
+                    <span class="topic-number">02</span>
+                    <span class="topic-title">Equations of Equilibrium</span>
+                    <span class="arrow">⌄</span>
+                </summary>
+
+                <div class="answer">
+
+                    <h3>Definition of Equilibrium</h3>
+
+                    <p>
+                        A body is said to be in equilibrium when the
+                        resultant of all forces and the resultant moment
+                        acting on it are zero. A body in static equilibrium
+                        remains at rest.
+                    </p>
+
+                    <h3>1. Coplanar Concurrent Force System</h3>
+
+                    <p>
+                        A coplanar concurrent force system consists of
+                        forces which act in the same plane and whose
+                        lines of action pass through a common point.
+                    </p>
+
+                    <p>The conditions of equilibrium are:</p>
+
+                    <div class="formula">
+                        ΣFx = 0
+                    </div>
+
+                    <div class="formula">
+                        ΣFy = 0
+                    </div>
+
+                    <p>
+                        The sum of horizontal force components and the
+                        sum of vertical force components must both be zero.
+                    </p>
+
+                    <h3>2. General Coplanar Force System</h3>
+
+                    <p>
+                        A general coplanar force system consists of forces
+                        acting in the same plane, but their lines of action
+                        may not pass through one common point.
+                    </p>
+
+                    <p>The three conditions of equilibrium are:</p>
+
+                    <div class="formula">
+                        ΣFx = 0
+                    </div>
+
+                    <div class="formula">
+                        ΣFy = 0
+                    </div>
+
+                    <div class="formula">
+                        ΣM = 0
+                    </div>
+
+                    <p>
+                        Here, ΣM = 0 means that the algebraic sum of
+                        moments of all forces about any convenient
+                        reference point is zero.
+                    </p>
+
+                    <h3>Sign Convention</h3>
+
+                    <ul>
+                        <li>Rightward forces are generally taken as positive.</li>
+                        <li>Leftward forces are generally taken as negative.</li>
+                        <li>Upward forces are generally taken as positive.</li>
+                        <li>Downward forces are generally taken as negative.</li>
+                        <li>Anticlockwise moments are generally positive.</li>
+                        <li>Clockwise moments are generally negative.</li>
+                    </ul>
+
+                    <h3>Applications</h3>
+
+                    <p>
+                        Equations of equilibrium are used to calculate
+                        support reactions, cable tensions, contact
+                        reactions and unknown forces in structures.
+                    </p>
+
+                </div>
+            </details>
+
+            <!-- TOPIC 3 -->
+            <details class="topic-card">
+                <summary>
+                    <span class="topic-number">03</span>
+                    <span class="topic-title">Free Body Diagram, Active and Reactive Forces</span>
+                    <span class="arrow">⌄</span>
+                </summary>
+
+                <div class="answer">
+
+                    <h3>Free Body Diagram (FBD)</h3>
+
+                    <p>
+                        A free body diagram is a simplified diagram
+                        of a body isolated from its surroundings,
+                        showing all the external forces and moments
+                        acting on that body.
+                    </p>
+
+                    <h3>Steps to Draw an FBD</h3>
+
+                    <ol>
+                        <li>Identify the body whose equilibrium is to be studied.</li>
+                        <li>Isolate the body from its surroundings.</li>
+                        <li>Remove the supports and replace them with their reactions.</li>
+                        <li>Show all applied loads and external forces.</li>
+                        <li>Show the weight of the body acting through its centre of gravity.</li>
+                        <li>Mark all known dimensions and force directions.</li>
+                    </ol>
+
+                    <h3>Active Forces</h3>
+
+                    <p>
+                        Active forces are the forces applied externally
+                        to a body. They tend to produce or change the
+                        motion of the body.
+                    </p>
+
+                    <p><b>Examples:</b></p>
+
+                    <ul>
+                        <li>Applied force</li>
+                        <li>Weight of a body</li>
+                        <li>External load</li>
+                        <li>Pulling force or tension applied to a body</li>
+                    </ul>
+
+                    <h3>Reactive Forces</h3>
+
+                    <p>
+                        Reactive forces are the forces developed by
+                        supports or contact surfaces to resist the
+                        applied forces and maintain equilibrium.
+                    </p>
+
+                    <p><b>Examples:</b></p>
+
+                    <ul>
+                        <li>Normal reaction</li>
+                        <li>Hinge or pin reactions</li>
+                        <li>Roller support reaction</li>
+                        <li>Fixed support reactions</li>
+                    </ul>
+
+                    <h3>Importance of FBD</h3>
+
+                    <ul>
+                        <li>It helps identify all forces acting on a body.</li>
+                        <li>It makes equilibrium equations easier to apply.</li>
+                        <li>It helps calculate unknown reactions and tensions.</li>
+                        <li>It is an important first step in solving mechanics numericals.</li>
+                    </ul>
+
+                </div>
+            </details>
+
+            <!-- TOPIC 4 -->
+            <details class="topic-card">
+                <summary>
+                    <span class="topic-number">04</span>
+                    <span class="topic-title">Types of Beams</span>
+                    <span class="arrow">⌄</span>
+                </summary>
+
+                <div class="answer">
+
+                    <h3>Definition of Beam</h3>
+
+                    <p>
+                        A beam is a structural member which is generally
+                        horizontal and carries loads acting perpendicular
+                        or transverse to its longitudinal axis. Beams
+                        transfer loads to their supports.
+                    </p>
+
+                    <h3>1. Simply Supported Beam</h3>
+
+                    <p>
+                        A simply supported beam is supported by a hinge
+                        or pin at one end and a roller at the other end.
+                        It can rotate at the supports but cannot move
+                        vertically.
+                    </p>
+
+                    <h3>2. Cantilever Beam</h3>
+
+                    <p>
+                        A cantilever beam is fixed at one end and free
+                        at the other end. The fixed end provides
+                        horizontal reaction, vertical reaction and
+                        a resisting moment.
+                    </p>
+
+                    <h3>3. Overhanging Beam</h3>
+
+                    <p>
+                        An overhanging beam is a beam in which one or
+                        both ends extend beyond the supports.
+                    </p>
+
+                    <h3>4. Fixed Beam</h3>
+
+                    <p>
+                        A fixed beam is rigidly fixed at both ends.
+                        The supports prevent horizontal movement,
+                        vertical movement and rotation at the ends.
+                    </p>
+
+                    <h3>5. Continuous Beam</h3>
+
+                    <p>
+                        A continuous beam is a beam supported at more
+                        than two points, creating multiple spans.
+                    </p>
+
+                    <h3>Applications of Beams</h3>
+
+                    <ul>
+                        <li>Bridges</li>
+                        <li>Building floors and roofs</li>
+                        <li>Industrial structures</li>
+                        <li>Machine frames</li>
+                    </ul>
+
+                </div>
+            </details>
+
+            <!-- TOPIC 5 -->
+            <details class="topic-card">
+                <summary>
+                    <span class="topic-number">05</span>
+                    <span class="topic-title">Types of Supports and Their Reactions</span>
+                    <span class="arrow">⌄</span>
+                </summary>
+
+                <div class="answer">
+
+                    <h3>Introduction</h3>
+
+                    <p>
+                        Supports are provided to hold a structure
+                        in position and prevent unwanted movement.
+                        The forces developed by supports are called
+                        support reactions.
+                    </p>
+
+                    <h3>1. Roller Support</h3>
+
+                    <p>
+                        A roller support allows horizontal movement
+                        and rotation but prevents movement normal
+                        to the supporting surface.
+                    </p>
+
+                    <p>
+                        It provides one reaction perpendicular to
+                        the supporting surface.
+                    </p>
+
+                    <h3>2. Hinged or Pinned Support</h3>
+
+                    <p>
+                        A hinged support allows rotation but prevents
+                        horizontal and vertical translation.
+                    </p>
+
+                    <p>It provides two reaction components:</p>
+
+                    <div class="formula">
+                        Horizontal reaction = Ax
+                    </div>
+
+                    <div class="formula">
+                        Vertical reaction = Ay
+                    </div>
+
+                    <h3>3. Fixed Support</h3>
+
+                    <p>
+                        A fixed support prevents horizontal movement,
+                        vertical movement and rotation.
+                    </p>
+
+                    <p>It provides three reactions:</p>
+
+                    <ul>
+                        <li>Horizontal reaction</li>
+                        <li>Vertical reaction</li>
+                        <li>Moment reaction</li>
+                    </ul>
+
+                    <h3>4. Smooth Surface Support</h3>
+
+                    <p>
+                        A smooth surface provides a normal reaction
+                        perpendicular to the contact surface.
+                        It does not provide frictional resistance.
+                    </p>
+
+                    <h3>5. Cable or String Support</h3>
+
+                    <p>
+                        A cable or string can carry tension only.
+                        The tension force acts along the direction
+                        of the cable and pulls the connected body.
+                    </p>
+
+                    <h3>Important Point</h3>
+
+                    <p>
+                        When solving numerical problems, replace
+                        every support in the free body diagram with
+                        its correct reaction components.
+                    </p>
+
+                </div>
+            </details>
+
+            <!-- TOPIC 6 -->
+            <details class="topic-card">
+                <summary>
+                    <span class="topic-number">06</span>
+                    <span class="topic-title">Sine Rule</span>
+                    <span class="arrow">⌄</span>
+                </summary>
+
+                <div class="answer">
+
+                    <h3>Statement of Sine Rule</h3>
+
+                    <p>
+                        According to the sine rule, in any triangle,
+                        the ratio of each side to the sine of its
+                        opposite angle is constant.
+                    </p>
+
+                    <div class="formula">
+                        a / sin A = b / sin B = c / sin C
+                    </div>
+
+                    <p>Where:</p>
+
+                    <ul>
+                        <li>a, b and c are the sides of a triangle.</li>
+                        <li>A, B and C are the angles opposite to those sides.</li>
+                    </ul>
+
+                    <h3>Application in Engineering Mechanics</h3>
+
+                    <p>
+                        The sine rule is used to determine unknown
+                        forces and angles in force triangles, especially
+                        when three forces acting at a point are in
+                        equilibrium.
+                    </p>
+
+                    <h3>Example</h3>
+
+                    <p>
+                        In a triangle, side a = 10 cm, angle A = 30°
+                        and angle B = 60°. Find side b.
+                    </p>
+
+                    <p><b>Using sine rule:</b></p>
+
+                    <div class="formula">
+                        a / sin A = b / sin B
+                    </div>
+
+                    <div class="formula">
+                        10 / sin 30° = b / sin 60°
+                    </div>
+
+                    <div class="formula">
+                        b = (10 × sin 60°) / sin 30°
+                    </div>
+
+                    <div class="formula">
+                        b = (10 × 0.866) / 0.5
+                    </div>
+
+                    <div class="formula">
+                        b = 17.32 cm
+                    </div>
+
+                    <p>
+                        Therefore, the length of side b is 17.32 cm.
+                    </p>
+
+                </div>
+            </details>
+
+            <!-- TOPIC 7 -->
+            <details class="topic-card">
+                <summary>
+                    <span class="topic-number">07</span>
+                    <span class="topic-title">Numerical Problems – Complete Solutions</span>
+                    <span class="arrow">⌄</span>
+                </summary>
+
+                <div class="answer">
+
+                    <h3>Unit 2 Numerical Question Bank</h3>
+
+                    <p>
+                        This section contains the 19 numerical
+                        questions listed in your Engineering Mechanics
+                        Unit II question bank.
+                    </p>
+
+                    <p>
+                        We will solve each question with:
+                    </p>
+
+                    <ul>
+                        <li>Given data</li>
+                        <li>Required quantity</li>
+                        <li>Free body diagram</li>
+                        <li>Relevant equilibrium equations</li>
+                        <li>Step-by-step calculations</li>
+                        <li>Final answer with units</li>
+                    </ul>
+
+                    <h3>Questions Included</h3>
+
+                    <ol>
+                        <li>Normal reactions of a cylinder resting between inclined planes.</li>
+                        <li>Support reactions of a simply supported beam.</li>
+                        <li>Support reactions of a simply supported beam of 6 m span.</li>
+                        <li>Critical loads and reaction of a boom supported by a cable.</li>
+                        <li>Support reactions of an overhanging beam.</li>
+                        <li>Normal reactions of a cylinder resting in a trough.</li>
+                        <li>Tensions in two cables supporting a 30 kg cylinder.</li>
+                        <li>Support reactions of an 8 m beam carrying a UDL of 10 kN/m.</li>
+                        <li>Forces in the jib and tie of a jib crane.</li>
+                        <li>Horizontal and vertical components of support reactions.</li>
+                        <li>Reactions of two rollers supported by an inclined plane and vertical wall.</li>
+                        <li>Support reactions of a loaded beam.</li>
+                        <li>Reactions of a beam with a hinge and an inclined roller support.</li>
+                        <li>Reaction and cable tension of a beam supported by a cable.</li>
+                        <li>Tension in cable BC for a beam in equilibrium.</li>
+                        <li>Support reactions of a loaded beam.</li>
+                        <li>Normal reactions supporting a cycle in equilibrium.</li>
+                        <li>Tensions in connected flexible cables supporting two loads.</li>
+                        <li>Length of overhang when reaction at B is twice reaction at A.</li>
+                    </ol>
+
+                    <p class="note">
+                        Note: Several questions depend on diagrams
+                        in the original question bank. Their exact
+                        numerical solutions will be added using
+                        those diagrams so that no dimensions or
+                        force directions are assumed.
+                    </p>
+
+                </div>
+            </details>
+
+        </div>
+
+    </section>
+
+    <!-- BACK BUTTON -->
+    <div class="back-section">
+        <a href="units.html" class="back-button">← Back to Units</a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 MECH SOLVER</p>
+        <p>Learn. Calculate. Understand.</p>
+    </footer>
+
+</body>
+</html>
+

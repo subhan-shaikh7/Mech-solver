@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MECH SOLVER | Couple</title>
+
+    <link rel="stylesheet" href="css/couple.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">MECH SOLVER</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="units.html">Units</a>
+            <a href="unit1.html">Unit 1</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-heading">
+            <p class="unit-label">UNIT 1 - FORCES & MOMENTS</p>
+
+            <h1>Couple Calculator</h1>
+
+            <p>
+                Calculate the moment produced by two equal,
+                opposite and parallel forces.
+            </p>
+        </section>
+
+        <section class="calculator-container">
+
+            <div class="input-card">
+
+                <h2>Enter Numerical Values</h2>
+
+                <p class="instruction">
+                    Enter the magnitude of either force and the
+                    perpendicular distance between the forces.
+                </p>
+
+                <div class="form-group">
+                    <label for="force">Force (F) in Newton (N)</label>
+                    <input
+                        type="number"
+                        id="force"
+                        placeholder="Example: 50"
+                        min="0"
+                        step="any">
+                </div>
+
+                <div class="form-group">
+                    <label for="distance">
+                        Perpendicular Distance (d) in metres (m)
+                    </label>
+                    <input
+                        type="number"
+                        id="distance"
+                        placeholder="Example: 2"
+                        min="0"
+                        step="any">
+                </div>
+
+                <div class="form-group">
+                    <label for="direction">Direction of Couple</label>
+
+                    <select id="direction">
+                        <option value="anticlockwise">Anticlockwise</option>
+                        <option value="clockwise">Clockwise</option>
+                    </select>
+                </div>
+
+                <button id="calculateBtn" type="button">
+                    Calculate Couple
+                </button>
+
+                <button id="resetBtn" type="button" class="reset-btn">
+                    Reset
+                </button>
+
+            </div>
+
+            <div class="diagram-card">
+
+                <h2>Couple Diagram</h2>
+
+                <p class="diagram-description">
+                    Two equal and opposite parallel forces
+                    separated by perpendicular distance d.
+                </p>
+
+                <div class="diagram-area">
+
+                    <svg
+                        id="coupleDiagram"
+                        viewBox="0 0 500 320"
+                        xmlns="http://www.w3.org/2000/svg">
+
+                        <!-- Horizontal reference line -->
+
+                        <line
+                            x1="65" y1="160"
+                            x2="435" y2="160"
+                            stroke="#d5dfeb"
+                            stroke-width="2"
+                            stroke-dasharray="6,5"/>
+
+                        <!-- First force -->
+
+                        <line
+                            x1="150" y1="235"
+                            x2="150" y2="65"
+                            stroke="#159bc2"
+                            stroke-width="4"/>
+
+                        <polygon
+                            points="150,45 139,68 161,68"
+                            fill="#159bc2"/>
+
+                        <text
+                            x="125" y="35"
+                            font-size="18"
+                            fill="#159bc2">F</text>
+
+                        <!-- Second force -->
+
+                        <line
+                            x1="350" y1="85"
+                            x2="350" y2="255"
+                            stroke="#e67e22"
+                            stroke-width="4"/>
+
+                        <polygon
+                            points="350,275 339,252 361,252"
+                            fill="#e67e22"/>
+
+                        <text
+                            x="365" y="275"
+                            font-size="18"
+                            fill="#e67e22">F</text>
+
+                        <!-- Distance line -->
+
+                        <line
+                            x1="150" y1="295"
+                            x2="350" y2="295"
+                            stroke="#45c4e8"
+                            stroke-width="2"/>
+
+                        <line
+                            x1="150" y1="285"
+                            x2="150" y2="305"
+                            stroke="#45c4e8"
+                            stroke-width="2"/>
+
+                        <line
+                            x1="350" y1="285"
+                            x2="350" y2="305"
+                            stroke="#45c4e8"
+                            stroke-width="2"/>
+
+                        <text
+                            id="distanceLabel"
+                            x="250" y="315"
+                            text-anchor="middle"
+                            font-size="16"
+                            fill="#102b49">Distance (d)</text>
+
+                        <!-- Couple direction -->
+
+                        <path
+                            id="coupleArc"
+                            d="M 205 110 A 65 65 0 1 1 295 110"
+                            fill="none"
+                            stroke="#e67e22"
+                            stroke-width="3"/>
+
+                        <polygon
+                            id="coupleArrow"
+                            points="295,110 280,107 290,123"
+                            fill="#e67e22"/>
+
+                        <text
+                            x="250" y="185"
+                            text-anchor="middle"
+                            font-size="15"
+                            fill="#102b49">Couple</text>
+
+                    </svg>
+
+                </div>
+
+                <div class="diagram-legend">
+                    <span>
+                        <i class="force-color"></i>
+                        Force 1
+                    </span>
+
+                    <span>
+                        <i class="second-force-color"></i>
+                        Force 2
+                    </span>
+
+                    <span>
+                        <i class="distance-color"></i>
+                        Distance
+                    </span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="result-card">
+
+            <h2>Step-by-Step Solution</h2>
+
+            <div id="result">
+                <p>
+                    Enter the numerical values and click
+                    Calculate Couple to see the solution.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="formula-card">
+
+            <h2>Formula Used</h2>
+
+            <p class="formula">M = F × d</p>
+
+            <p>
+                The moment of a couple is equal to the product
+                of either force and the perpendicular distance
+                between their lines of action.
+            </p>
+
+            <ul>
+                <li>M = Moment of couple (N·m)</li>
+                <li>F = Magnitude of either force (N)</li>
+                <li>d = Perpendicular distance (m)</li>
+            </ul>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 MECH SOLVER | Engineering Mechanics</p>
+    </footer>
+
+    <script src="js/couple.js"></script>
+
+</body>
+</html>

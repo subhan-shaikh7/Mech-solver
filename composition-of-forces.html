@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MECH SOLVER | Composition of Forces</title>
+    <link rel="stylesheet" href="css/composition-of-forces.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">MECH SOLVER</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="units.html">Units</a>
+        <a href="unit1.html">Unit 1</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <p class="tagline">UNIT 1 - FORCE SYSTEM</p>
+        <h1>Composition of Forces</h1>
+        <p>Combine two or more forces into a single resultant force.</p>
+    </section>
+
+    <section class="calculator">
+        <h2>Enter Force Details</h2>
+
+        <p class="info">
+            Enter the magnitude and angle of each force.
+            Angles are measured anticlockwise from the positive X-axis.
+        </p>
+
+        <div class="table-heading">
+            <span>Force</span>
+            <span>Magnitude (N)</span>
+            <span>Angle (°)</span>
+            <span>Action</span>
+        </div>
+
+        <div id="forceInputs"></div>
+
+        <button type="button" id="addForceBtn" class="add-btn">
+            + Add Another Force
+        </button>
+
+        <div class="buttons">
+            <button type="button" id="calculateBtn" class="calculate-btn">
+                Calculate Resultant
+            </button>
+
+            <button type="button" id="resetBtn" class="reset-btn">
+                Reset
+            </button>
+        </div>
+    </section>
+
+    <section class="diagram-section">
+        <h2>Force Diagram</h2>
+
+        <svg id="forceDiagram" viewBox="0 0 650 430">
+            <text x="325" y="215" text-anchor="middle">
+                Force diagram will appear here.
+            </text>
+        </svg>
+
+        <div class="legend">
+            <span><i class="force-key"></i> Applied forces</span>
+            <span><i class="resultant-key"></i> Resultant force</span>
+        </div>
+    </section>
+
+    <section class="result-section">
+        <h2>Step-by-Step Solution</h2>
+
+        <div id="result">
+            <p>Enter the force details and click Calculate Resultant.</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 MECH SOLVER | Engineering Mechanics</p>
+    <p>Learn. Calculate. Understand.</p>
+</footer>
+
+<script src="js/composition-of-forces.js"></script>
+</body>
+</html>

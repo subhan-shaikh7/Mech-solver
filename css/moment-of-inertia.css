@@ -1,0 +1,312 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f3f6fb;
+    color: #172b45;
+}
+
+header {
+    background: #102b49;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #45c4e8;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #45c4e8;
+}
+
+main {
+    width: 88%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.heading p:first-child {
+    color: #168fb5;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.heading h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.heading p:last-child {
+    color: #64748b;
+}
+
+.calculator,
+.diagram-section,
+.result-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(16, 43, 73, 0.08);
+}
+
+h2 {
+    color: #102b49;
+    margin-bottom: 16px;
+}
+
+.field {
+    margin-bottom: 18px;
+}
+
+.field label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.field input,
+.field select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    background: white;
+    color: #172b45;
+}
+
+.field input:focus,
+.field select:focus {
+    outline: none;
+    border-color: #45c4e8;
+}
+
+.description {
+    background: #f3f6fb;
+    border-left: 4px solid #45c4e8;
+    border-radius: 6px;
+    padding: 15px;
+    line-height: 1.7;
+    color: #52647a;
+    margin: 15px 0 25px;
+}
+
+.dimension-heading {
+    margin-top: 10px;
+}
+
+.info {
+    color: #64748b;
+    margin-bottom: 18px;
+    line-height: 1.6;
+}
+
+.dimension-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+button {
+    padding: 13px 20px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    opacity: 0.88;
+    transform: translateY(-1px);
+}
+
+.calculate-btn {
+    background: #45c4e8;
+    color: #102b49;
+}
+
+.reset-btn {
+    background: #e2e8f0;
+    color: #172b45;
+}
+
+.diagram-section svg {
+    width: 100%;
+    min-height: 250px;
+    background: #f8fafc;
+    border-radius: 8px;
+}
+
+.section-shape {
+    fill: rgba(69, 196, 232, 0.3);
+    stroke: #168fb5;
+    stroke-width: 2.5;
+    stroke-linejoin: round;
+}
+
+.hole-shape {
+    fill: #f8fafc;
+    stroke: #e74c3c;
+    stroke-width: 2;
+    stroke-dasharray: 6 4;
+}
+
+.axis-line {
+    stroke: #087f5b;
+    stroke-width: 1.8;
+    stroke-dasharray: 7 5;
+}
+
+.centroid-dot {
+    fill: #087f5b;
+    stroke: white;
+    stroke-width: 2;
+}
+
+.diagram-text {
+    fill: #102b49;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.legend {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+    color: #52647a;
+    font-size: 13px;
+}
+
+.legend span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.legend i {
+    width: 14px;
+    height: 14px;
+    display: inline-block;
+    border-radius: 3px;
+}
+
+.section-key {
+    background: #45c4e8;
+}
+
+.axis-key {
+    background: #087f5b;
+}
+
+.result-box {
+    background: #f3f6fb;
+    padding: 18px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+}
+
+.result-box h3,
+.solution-step h3 {
+    color: #168fb5;
+    margin-bottom: 10px;
+}
+
+.solution-step {
+    padding: 16px 0;
+    border-bottom: 1px solid #e2e8f0;
+    line-height: 1.9;
+}
+
+.answer {
+    color: #087f5b;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.error {
+    color: #dc2626;
+    font-weight: bold;
+    line-height: 1.7;
+}
+
+footer {
+    background: #102b49;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    main {
+        width: 92%;
+    }
+
+    .heading h1 {
+        font-size: 26px;
+    }
+
+    .dimension-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .buttons button {
+        width: 100%;
+    }
+
+    .calculator,
+    .diagram-section,
+    .result-section {
+        padding: 18px;
+    }
+}
